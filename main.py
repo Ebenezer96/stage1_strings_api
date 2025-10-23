@@ -3,6 +3,8 @@ from pydantic import BaseModel
 from hashlib import sha256
 from datetime import datetime
 
+import utils.transport
+import utils.session
 app = FastAPI(title="String Analyzer Service")
 
 # in-memory database
